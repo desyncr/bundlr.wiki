@@ -1,0 +1,1 @@
+![Diagram](https://raw.githubusercontent.com/desyncr/bundlr/master/docs/Bundlr%20architecture.png)
